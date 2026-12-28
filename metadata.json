@@ -1,0 +1,6 @@
+{
+  "name": "FolioPDF",
+  "description": "Convert unlimited images to PDF with drag-and-drop reordering, live compression, and customizable page layout directly in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
